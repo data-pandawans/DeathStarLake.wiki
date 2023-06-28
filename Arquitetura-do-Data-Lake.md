@@ -67,5 +67,6 @@ Ao seguir esta estrutura de diretórios, podemos garantir que os dados sejam man
   - `/...`: Outras aplicações de projeto.
 
 ---
-atualizado em: julho de 2023
-[viniciusgribas](github.com/viniciusgribas)
+**atualizado em: julho de 2023**
+
+**[viniciusgribas](github.com/viniciusgribas)**
