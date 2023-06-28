@@ -1,3 +1,3 @@
 ---
-**Atualizado em: ** julho de 2023
+**Atualizado em:** julho de 2023
 
