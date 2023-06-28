@@ -66,3 +66,6 @@ Ao seguir esta estrutura de diretórios, podemos garantir que os dados sejam man
   - `/tableau`: Contém os arquivos de trabalho do Tableau.
   - `/...`: Outras aplicações de projeto.
 
+
+julho de 2023
+@viniciusgribas
