@@ -1,4 +1,3 @@
-# SWAPI
 ## Endpoints:
 
 - `/people`: Retorna informações sobre os personagens da saga Star Wars.
