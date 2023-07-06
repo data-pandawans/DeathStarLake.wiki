@@ -57,6 +57,13 @@ Aqui está uma tabela que apresenta os detalhes de relacionamento de cada recurs
 |           | people                     | Lista de URLs dos personagens que pertencem à espécie      |
 |           | films                      | Lista de URLs dos filmes em que a espécie aparece          |
 
+## Paginação:
+O sistema de paginação da API segue o padrão de paginação comumente utilizado em APIs RESTful. A páginação é usada para dividir grandes conjuntos de dados em páginas menores, facilitando a recuperação e visualização desses dados em partes.
+
+A API usa a paginação baseada em cursor, onde o cliente especifica um ponto de referência (um cursor) para obter a próxima página de resultados. O cursor é fornecido na resposta da API como um campo chamado "next" que contém a URL para a próxima página.
+
+Por exemplo, ao fazer uma chamada para a API para obter a lista de filmes, você receberá uma resposta JSON com os resultados e um campo "next" contendo a URL para a próxima página. Se você quiser obter os resultados da próxima página, basta fazer uma nova solicitação GET para a URL fornecida em "next".
+
 ## Autenticação:
 
 A SWAPI não requer autenticação. Portanto, é possível fazer solicitações aos endpoints sem a necessidade de chaves de API ou tokens.
